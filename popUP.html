@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salin Cepat - Data Lamaran</title>  
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* General Body & Font */
+        body {
+            width: 380px;
+            font-family: 'Inter', sans-serif;
+            background-color: #1e293b; /* slate-800 */
+            color: #ffffff;
+            padding: 1rem;
+            margin: 0;
+        }
+
+        /* Layout & Spacing */
+        .space-y-3 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.75rem; }
+        .space-y-2 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.5rem; }
+        .mb-4 { margin-bottom: 1rem; }
+        .p-2 { padding: 0.5rem; }
+        .pt-2 { padding-top: 0.5rem; }
+        .mr-2 { margin-right: 0.5rem; }
+        .h-5 { height: 1.25rem; }
+
+        /* Flexbox */
+        .flex { display: flex; }
+        .items-center { align-items: center; }
+        .justify-between { justify-content: space-between; }
+        .flex-grow { flex-grow: 1; }
+        .flex-shrink-0 { flex-shrink: 0; }
+
+        /* Typography */
+        h1 {
+            font-size: 1.25rem;
+            line-height: 1.75rem;
+            font-weight: 700;
+            text-align: center;
+            color: #22d3ee; /* cyan-400 */
+            margin-bottom: 1rem;
+        }
+        .text-xs { font-size: 0.75rem; line-height: 1rem; }
+        .text-sm { font-size: 0.875rem; line-height: 1.25rem; }
+        .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+        .text-center { text-align: center; }
+        .block { display: block; }
+
+        /* Colors */
+        .data-item { background-color: #334155; /* slate-700 */ }
+        .label-text { color: #94a3b8; /* slate-400 */ }
+        .status-text { color: #4ade80; /* green-400 */ }
+        
+        /* Borders */
+        .rounded-md { border-radius: 0.375rem; }
+
+        /* Button */
+        .copy-btn {
+            background-color: #0891b2; /* cyan-600 */
+            color: #ffffff;
+            font-weight: 700;
+            padding: 0.25rem 0.75rem;
+            border-radius: 0.375rem;
+            font-size: 0.875rem;
+            border: none;
+            cursor: pointer;
+            flex-shrink: 0;
+            transition: background-color 0.2s;
+        }
+        .copy-btn:hover {
+            background-color: #0e7490; /* cyan-700 */
+        }
+        .copy-btn.copied {
+            background-color: #22c55e; /* green-500 */
+        }
+    </style>
+</head>
+<body class="bg-slate-800 text-white p-4">
+    <div class="space-y-3">
+        <h1 class="text-xl font-bold text-center text-cyan-400 mb-4">Salin Cepat Data Anda</h1>
+        
+        <!-- Data Items -->
+        <div id="data-container" class="space-y-2">
+            <!-- Data akan dimasukkan oleh JavaScript -->
+        </div>
+
+        <p id="copy-status" class="text-center text-sm text-green-400 h-5 pt-2"></p>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
